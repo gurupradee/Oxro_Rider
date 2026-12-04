@@ -27,9 +27,12 @@ set OXRO_API_BASE_URL=http://10.0.2.2:3000/api
 RUN_APP.bat
 ```
 
-`10.0.2.2` is the Android emulator's host. Use your machine's LAN IP for a
-physical device. Never put secrets in `--dart-define` values — they are
-compiled into the APK.
+`10.0.2.2` is the Android emulator's host. The app's network security config
+allows cleartext HTTP only to `10.0.2.2`, `localhost` and `127.0.0.1`; all
+other traffic must use HTTPS. For a physical device, either serve the API over
+HTTPS or add your LAN IP to
+`android/app/src/main/res/xml/network_security_config.xml` for local testing.
+Never put secrets in `--dart-define` values — they are compiled into the APK.
 
 Set `OXRO_SUPABASE_URL` / `OXRO_SUPABASE_ANON_KEY` only when the COD payment
 screen is needed. The Express server accepts Supabase access tokens when
