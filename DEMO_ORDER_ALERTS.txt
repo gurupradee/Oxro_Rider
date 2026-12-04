@@ -1,0 +1,38 @@
+OXRO PARTNER - DEMO NEW ORDER POPUP + SOUND
+=========================================
+BASE: OXRO_Partner_Namakkal_Maps_Animation_Full_Project.zip
+
+Only these 3 existing demo orders generate an alert per queue:
+  1) Old Bus Stand -> New Bus Stand, Namakkal
+  2) Mohanur Road -> Anjaneyar Temple, Namakkal
+  3) Old Bus Stand -> Anjaneyar Temple, Namakkal
+
+ALERT FLOW
+- Book a shift and switch ONLINE while its time window is open.
+- Offer 1 opens immediately; offer 2 after 5 seconds; offer 3 after 10 seconds.
+- Each newly available offer triggers ONE animated modal popup + alert sound.
+- Android foreground: system notification tone + short vibration.
+- Chrome foreground: an original included WAV tone, subject to browser audio policy.
+- Popup shows order details, 60-second countdown, existing Accept and Decline actions.
+- Close (X) hides the popup without declining; offer remains on Home.
+- If an offer expires or a delivery is accepted, its popup closes.
+- This is in-app, foreground demo behavior only. NO push/backend/background alert.
+
+REPLACEMENT VERSION
+Unzip directly on top of your existing OXRO Partner project. Keep other files.
+Files have the same relative paths as in the project. Allow overwrite.
+Android MainActivity.kt and AndroidManifest.xml are changed for audio/vibration.
+
+REBUILD (PowerShell in the project root)
+  flutter pub get
+  flutter run -d chrome
+OR on Android:
+  flutter build apk
+
+After editing Kotlin/AndroidManifest, hot restart is NOT enough to test
+Android audio: fully stop app and rebuild/reinstall with flutter run or apk.
+If Chrome blocks audio, click the Online switch / interact with the page.
+Ensure Windows/Chrome sound is not muted.
+If APK build reports 'not enough space on the disk', free C: storage and
+retry. This is not caused by the popup code.
+

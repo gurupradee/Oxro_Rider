@@ -1,0 +1,58 @@
+name: oxro_partner
+description: OXRO food delivery partner frontend with an offline demo repository.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  maplibre_gl: 0.27.1
+  intl: any
+  image_picker: 1.1.2
+  image_picker_android: 0.8.13
+  path_provider: 2.1.5
+  path_provider_android: 2.2.17
+  qr_flutter: 4.1.0
+  share_plus: 10.1.4
+  shared_preferences: 2.5.5
+  shared_preferences_android: 2.4.11
+  url_launcher: ^6.3.0
+  web: ^1.1.1
+  pdf: ^3.11.3
+  battery_plus: ^7.1.2
+  geolocator: ^14.0.2
+  internet_connection_checker_plus: ^3.1.2
+  http: ^1.6.0
+  file_picker: 10.3.10
+  android_intent_plus: ^6.1.0
+  razorpay_flutter: 1.4.7
+  supabase_flutter: 2.18.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/audio/
+    - assets/fonts/Inter-OFL.txt
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-400.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-500.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-600.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-700.ttf
+          weight: 700
+        - asset: assets/fonts/Inter-800.ttf
+          weight: 800

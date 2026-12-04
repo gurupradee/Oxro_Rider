@@ -1,0 +1,23 @@
+# Dart / Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+build/
+coverage/
+*.log
+*.iml
+.idea/
+# Android generated host data and signing secrets
+android/local.properties
+android/.gradle/
+android/captures/
+android/key.properties
+**/*.keystore
+**/*.jks
+
+# Local backups
+*.zip
+# Kotlin generated
+android/.kotlin/

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="oxro_rider_app_name" translatable="false">OXRO Rider</string>
+    <color name="oxro_rider_launch_background">#012CF4</color>
+    <color name="oxro_rider_launcher_background">#080F4E</color>
+    <style name="OxroRiderLaunchBase" parent="@style/LaunchTheme">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/oxro_rider_launch_background</item>
+        <item name="android:navigationBarColor">@color/oxro_rider_launch_background</item>
+    </style>
+    <style name="OxroRiderLaunchTheme" parent="@style/OxroRiderLaunchBase">
+        <item name="android:windowBackground">@drawable/oxro_rider_launch_background</item>
+    </style>
+</resources>
