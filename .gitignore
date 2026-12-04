@@ -21,3 +21,9 @@ android/key.properties
 *.zip
 # Kotlin generated
 android/.kotlin/
+
+# Node backend
+node_modules/
+.env
+.env.*
+!.env.example
